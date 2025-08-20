@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mentor4AI | Research Mentorship</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: #fafafa;
+    }
+    header {
+      background: #4a148c;
+      color: #fff;
+      padding: 1rem 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    header nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1100px;
+      margin: auto;
+    }
+    header nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 1rem;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    header nav a:hover {
+      color: #ffeb3b;
+    }
+    .hero {
+      text-align: center;
+      padding: 4rem 2rem;
+      background: linear-gradient(135deg, #6a1b9a, #8e24aa);
+      color: white;
+    }
+    .hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+    .hero p {
+      font-size: 1.2rem;
+    }
+    section {
+      padding: 3rem 2rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+    section h2 {
+      text-align: center;
+      margin-bottom: 2rem;
+      color: #4a148c;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      padding: 1.5rem;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+      transition: transform 0.2s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    footer {
+      background: #4a148c;
+      color: #fff;
+      text-align: center;
+      padding: 2rem;
+      margin-top: 2rem;
+    }
+    .btn {
+      display: inline-block;
+      padding: 0.7rem 1.5rem;
+      margin-top: 1rem;
+      background: #6a1b9a;
+      color: #fff;
+      border-radius: 5px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+    .btn:hover {
+      background: #8e24aa;
+    }
+    form {
+      max-width: 600px;
+      margin: auto;
+      background: #fff;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+    }
+    form input, form textarea, form button {
+      width: 100%;
+      padding: 0.8rem;
+      margin: 0.5rem 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    form button {
+      background: #6a1b9a;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    form button:hover {
+      background: #8e24aa;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo"><strong>Mentor4AI</strong></div>
+      <div>
+        <a href="#about">About</a>
+        <a href="#how">How It Works</a>
+        <a href="#mentors">Mentors</a>
+        <a href="#apply">Apply</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Empowering the Next Generation of AI Researchers</h1>
+    <p>A free, volunteer-led initiative guiding students to publish their first AI research paper.</p>
+    <a href="#apply" class="btn">Apply Now</a>
+  </section>
+
+  <section id="about">
+    <h2>About Mentor4AI</h2>
+    <p>Mentor4AI is a volunteer-driven mentorship platform supporting ambitious students and early-stage researchers in artificial intelligence. We provide structured guidance and constructive feedback on research planning, experimentation, implementation, and scientific writing—helping you achieve your first publication.</p>
+  </section>
+
+  <section id="how">
+    <h2>How It Works</h2>
+    <div class="grid">
+      <div class="card"><h3>1. Apply</h3><p>Submit your interest and research idea through our application form.</p></div>
+      <div class="card"><h3>2. Match</h3><p>We connect you with an experienced volunteer mentor aligned with your interests.</p></div>
+      <div class="card"><h3>3. Collaborate</h3><p>Work closely with your mentor, receiving guidance and feedback at every stage.</p></div>
+      <div class="card"><h3>4. Publish</h3><p>Develop your idea into a full paper and submit to a peer-reviewed venue.</p></div>
+    </div>
+  </section>
+
+  <section id="mentors">
+    <h2>Meet Our Mentors</h2>
+    <p style="text-align:center">Our mentors are researchers and professionals with expertise in AI, ML, and data science, volunteering their time to guide the next generation.</p>
+    <div class="grid">
+      <div class="card"><h3>Dr. A. Researcher</h3><p>Expert in Federated Learning and Trustworthy AI.</p></div>
+      <div class="card"><h3>Dr. B. Scientist</h3><p>Specialist in Medical Imaging and Deep Learning.</p></div>
+      <div class="card"><h3>Dr. C. Mentor</h3><p>Focus on NLP and Responsible AI.</p></div>
+    </div>
+  </section>
+
+  <section id="apply">
+    <h2>Apply for Mentorship</h2>
+    <p style="text-align:center">Fill out our quick form to get started with Mentor4AI.</p>
+    <div style="text-align:center">
+      <a href="https://forms.gle/yourformlink" class="btn" target="_blank">Apply Here</a>
+    </div>
+  </section>
+
+  <section id="faq">
+    <h2>FAQ</h2>
+    <div class="grid">
+      <div class="card"><h3>Who can apply?</h3><p>Any motivated student or early researcher interested in AI research.</p></div>
+      <div class="card"><h3>Does it cost anything?</h3><p>No. Mentor4AI is a 100% free, volunteer-led initiative.</p></div>
+      <div class="card"><h3>Do mentors do the work?</h3><p>No. All research activities must be performed by the student. Mentors provide guidance only.</p></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form action="https://formspree.io/f/your-form-id" method="POST">
+      <label for="name">Your Name</label>
+      <input type="text" name="name" required>
+      <label for="email">Your Email</label>
+      <input type="email" name="email" required>
+      <label for="message">Your Message</label>
+      <textarea name="message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p><strong>Disclaimer:</strong> All research activities—including literature review, experimentation, coding, implementation, and writing—must be carried out by the student. Mentors provide guidance and constructive feedback at each stage but do not perform the work.</p>
+    <p>&copy; 2025 Mentor4AI. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
